@@ -1,0 +1,62 @@
+# Windows Troubleshooting Lab
+
+**10 common Windows problems, investigated step by step on a real Windows 11 laptop.**
+
+This is a hands-on learning project for entry-level IT Support, Help Desk and Desktop Support roles. For each problem I document the symptoms, likely causes, the tools and commands I used, what I measured, and what I recommend. I only write down what I actually tested.
+
+## Progress
+
+| # | Problem | Status |
+|---|---|---|
+| 01 | [Slow computer](Problem-01-Slow-Computer/README.md) | Investigated, not fully resolved (RAM upgrade recommended, pending verification) |
+| 02 | Wi-Fi not connecting | Not started |
+| 03 | No internet access | Not started |
+| 04 | Printer not printing | Not started |
+| 05 | Software not opening | Not started |
+| 06 | Windows Update failure | Not started |
+| 07 | No sound from speakers | Not started |
+| 08 | USB device not detected | Not started |
+| 09 | Low disk space | Not started |
+| 10 | Computer overheating | Not started |
+
+## How each problem is documented
+
+1. Problem description and real-world scenario
+2. Common causes and symptoms
+3. Diagnostic steps and Windows tools used
+4. Commands, each explained before use, with risks noted
+5. Step-by-step troubleshooting procedure
+6. Findings (real measurements) and solution
+7. How the fix is verified
+8. Screenshots
+9. Interview questions
+
+## Test environment
+
+- Acer Aspire A315-44P, AMD Ryzen 7 5700U, 8 GB RAM, NVMe SSD
+- Windows 11
+
+## Skills practiced so far
+
+- Diagnosing performance problems with Task Manager and Resource Monitor
+- Collecting system information with read-only PowerShell commands
+- Separating symptoms from causes and recording limitations honestly
+- Writing technical documentation in Markdown and managing it with Git and GitHub
+
+## Repository structure
+
+```
+Windows-Troubleshooting-Lab/
+├── README.md
+├── Problem-01-Slow-Computer/
+├── Problem-02-WiFi-Not-Connecting/
+├── Problem-03-No-Internet/
+├── Problem-04-Printer-Not-Working/
+├── Problem-05-Software-Not-Opening/
+├── Problem-06-Windows-Update/
+├── Problem-07-No-Sound/
+├── Problem-08-USB-Not-Detected/
+├── Problem-09-Low-Disk-Space/
+├── Problem-10-Computer-Overheating/
+└── screenshots/
+```
