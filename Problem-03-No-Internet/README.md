@@ -139,9 +139,9 @@ I used `192.0.2.1`, an address reserved for documentation that never answers. Th
 
 ## 15. Screenshots
 
-![Healthy ping ladder: router, 8.8.8.8 and google.com all reply with 0% loss](../screenshots/03-ping-ladder-healthy.png)
+![DNS failure simulation (1 of 2)](../screenshots/03-dns-failure-simulation-1.png)
 
-![DNS failure simulation: DNS request timed out, unreachable host, and 8.8.8.8 still working](../screenshots/03-dns-failure-simulation.png)
+![DNS failure simulation (2 of 2)](../screenshots/03-dns-failure-simulation-2.png)
 
 ## 16. Limitations
 
