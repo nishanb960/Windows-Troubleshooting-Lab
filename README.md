@@ -9,7 +9,7 @@ This is a hands-on learning project for entry-level IT Support, Help Desk and De
 | # | Problem | Status |
 |---|---|---|
 | 01 | [Slow computer](Problem-01-Slow-Computer/README.md) | Investigated, not fully resolved (RAM upgrade recommended, pending verification) |
-| 02 | Wi-Fi not connecting | Not started |
+| 02 | [Wi-Fi not connecting](Problem-02-WiFi-Not-Connecting/README.md) | Healthy baseline documented; failure simulation not performed 
 | 03 | No internet access | Not started |
 | 04 | Printer not printing | Not started |
 | 05 | Software not opening | Not started |
