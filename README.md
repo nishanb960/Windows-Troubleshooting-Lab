@@ -9,11 +9,11 @@ This is a hands-on learning project for entry-level IT Support, Help Desk and De
 | # | Problem | Status |
 |---|---|---|
 | 01 | [Slow computer](Problem-01-Slow-Computer/README.md) | Investigated, not fully resolved (RAM upgrade recommended, pending verification) |
-| 02 | [Wi-Fi not connecting](Problem-02-WiFi-Not-Connecting/README.md) | Healthy baseline documented; failure simulation not performed 
+| 02 | [Wi-Fi not connecting](Problem-02-WiFi-Not-Connecting/README.md) | Healthy baseline documented; failure simulation not performed |
 | 03 | [No internet access](Problem-03-No-Internet/README.md) | Healthy baseline documented; DNS failure simulated safely |
 | 04 | [Printer not printing](Problem-04-Printer-Not-Working/README.md) | Found a virtual printer Paused and resumed it; stuck job not reproduced |
 | 05 | [Software not opening](Problem-05-Software-Not-Opening/README.md) | Crash and hang records investigated; Settings app hang cleared with End task; root cause not established |
-| 06 | Windows Update failure | Not started |
+| 06 | [Windows Update failure](Problem-06-Windows-Update/README.md) | Healthy baseline documented; no update failure found; missing-service error simulated |
 | 07 | No sound from speakers | Not started |
 | 08 | USB device not detected | Not started |
 | 09 | Low disk space | Not started |
