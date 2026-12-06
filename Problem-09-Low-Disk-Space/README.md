@@ -137,7 +137,7 @@ No low-disk-space problem was found. I did not create one.
 ## 14. Screenshots
 None linked. The installed apps list shows only app names and sizes, with no account details visible, and can be added after checking. The Settings window shows an account name at the top left, so crop it out.
 
-## 15. Interview questions (draft answers: rewrite in your own words)
+## 15. Interview questions 
 1. **A user's drive is almost full. What do you check first?** How much space is free and what percentage, then what uses it in Storage settings, starting with the Recycle Bin and Downloads.
 2. **Why can a nearly full drive make a PC slow?** Windows needs free space for temporary files and updates, and it struggles when it has little. My own drive had 35% free, so this was not the cause of the slowness in Problem 01.
 3. **What is the difference between deleting a file and emptying the Recycle Bin?** Deleting only moves the file to the Recycle Bin. Emptying it removes the files permanently.
