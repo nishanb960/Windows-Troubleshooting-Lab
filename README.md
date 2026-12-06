@@ -14,7 +14,7 @@ This is a hands-on learning project for entry-level IT Support, Help Desk and De
 | 04 | [Printer not printing](Problem-04-Printer-Not-Working/README.md) | Found a virtual printer Paused and resumed it; stuck job not reproduced |
 | 05 | [Software not opening](Problem-05-Software-Not-Opening/README.md) | Crash and hang records investigated; Settings app hang cleared with End task; root cause not established |
 | 06 | [Windows Update failure](Problem-06-Windows-Update/README.md) | Healthy baseline documented; no update failure found; missing-service error simulated |
-| 07 | No sound from speakers | Not started |
+| 07 | [No sound from speakers](Problem-07-No-Sound/README.md) | Healthy baseline documented; no sound fault found; mute symptom simulated and undone |
 | 08 | USB device not detected | Not started |
 | 09 | Low disk space | Not started |
 | 10 | Computer overheating | Not started |
