@@ -138,7 +138,7 @@ CPU use by OneDrive is a lead for the heat. A real overheating fault was not con
 ## 14. Screenshots
 None linked. A Task Manager CPU screenshot is safe if it does not show private app names. The restart event text contains no private details.
 
-## 15. Interview questions (draft answers: rewrite in your own words)
+## 15. Interview questions 
 1. **A user says the laptop gets very hot. What do you check first?** Airflow and the surface, then Task Manager for programs using the CPU, then the power mode.
 2. **What is thermal throttling, and how does the user notice it?** The CPU slows itself to cool down, so the PC feels slow when hot.
 3. **How would you tell whether a program or blocked airflow is the cause?** A program shows up as high CPU in Task Manager. Blocked airflow shows heat with low CPU use. On my laptop, OneDrive was using over 100% of a core.
