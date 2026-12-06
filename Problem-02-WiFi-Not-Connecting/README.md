@@ -140,6 +140,7 @@ Reading the error text carefully solved both quickly.
 ## 16. Privacy note
 
 Wi-Fi command output contains the network name, the router's hardware address, the laptop's hardware addresses and IP addresses. I left these out of this document.
+![Device Manager: Wi-Fi adapter working properly](../screenshots/02-device-manager-wifi-adapter.png)
 
 ## 17. Interview questions (my answers)
 
