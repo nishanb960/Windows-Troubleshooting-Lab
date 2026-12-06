@@ -142,6 +142,8 @@ I used `192.0.2.1`, an address reserved for documentation that never answers. Th
 ![DNS failure simulation (1 of 2)](../screenshots/03-dns-failure-simulation-1.png)
 
 ![DNS failure simulation (2 of 2)](../screenshots/03-dns-failure-simulation-2.png)
+![DNS Ping ladder](../screenshots/03-ping-ladder-healthy.png)
+
 
 ## 16. Limitations
 
