@@ -121,7 +121,7 @@ The USB hardware is detected and working. I did not reproduce a real "USB device
 ## 14. Screenshots
 ![Device Manager: warning icon on Bluetooth HID Device only](../screenshots/08-device-manager.png)
 
-## 15. Interview questions (draft answers: rewrite in your own words)
+## 15. Interview questions 
 1. **A user's flash drive doesn't show up. What do you check first?** Plug it into another port, then check whether Windows sees it in Device Manager or Disk Management.
 2. **How do you tell a bad port from a bad device?** Try the device in another port and on another computer. If it fails everywhere, the device is likely at fault. If it works elsewhere, suspect the port or driver.
 3. **What does a warning icon in Device Manager mean?** Windows found a problem with that device. The device status box shows an error code.

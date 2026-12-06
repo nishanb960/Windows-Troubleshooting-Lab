@@ -138,7 +138,7 @@ I practiced diagnosis only. I did not run any repair, reset, reinstall or `sfc` 
 ![Reliability Monitor](../screenshots/05-reliability-monitor.png)
 ![NetworkconnectionV2 crash detail](../screenshots/05-networkconnectionv2-crash.png)
 
-## 16. Interview questions (draft answers: rewrite in your own words)
+## 16. Interview questions 
 1. **A program won't open. What do you check first?** The exact error and when it started, then Task Manager for a hidden or frozen copy, then memory.
 2. **Why might clicking an icon do nothing even though the program is installed?** A hung copy may already be running, or the file may be missing or moved.
 3. **What is the difference between Repair and Reset for an app?** Repair tries to fix files and keeps data. Reset erases the app's data and settings.

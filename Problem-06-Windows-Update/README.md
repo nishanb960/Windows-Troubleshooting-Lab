@@ -129,7 +129,7 @@ No Windows Update failure was identified. No repair or system modification was n
 ![Update history](../screenshots/06-update-history.png)
 ![service hotfix](../screenshots/06-services-hotfix.png)
 
-## 15. Interview questions (draft answers: rewrite in your own words)
+## 15. Interview questions 
 1. **A Windows update keeps failing. What do you check first?** The exact error code and update name, then internet, free disk space, and whether a restart is pending.
 2. **Why might an update fail on a laptop with little free disk space?** The update needs room to download and install, and it cannot finish without it.
 3. **Why is a Stopped Windows Update service not necessarily a problem?** Windows starts some services only when needed. On my laptop BITS was Stopped with Manual startup while updates worked.

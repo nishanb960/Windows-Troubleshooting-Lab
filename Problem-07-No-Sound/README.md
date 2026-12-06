@@ -126,7 +126,7 @@ No audio fault was found. No repair or driver change was needed.
 ## 14. Screenshots
 None linked. Safe candidates after checking: the audio services output and the playback device list. Do not show the sound hardware list (it can contain personal names) or the Settings window top-left (it shows an account name).
 
-## 15. Interview questions (draft answers: rewrite in your own words)
+## 15. Interview questions 
 1. **A user has no sound. What do you check first?** Volume and mute, then the selected output device, then headphones or Bluetooth that might be taking the sound.
 2. **What does the Windows Audio service do?** It mixes audio from apps and sends it to the output device. If it stops, there is no sound.
 3. **Sound works in headphones but not in the speakers. What does that suggest?** The audio chain works. The problem is likely the speaker output selection, the speaker device, or the speakers themselves.
