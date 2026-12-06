@@ -11,7 +11,7 @@ This is a hands-on learning project for entry-level IT Support, Help Desk and De
 | 01 | [Slow computer](Problem-01-Slow-Computer/README.md) | Investigated, not fully resolved (RAM upgrade recommended, pending verification) |
 | 02 | [Wi-Fi not connecting](Problem-02-WiFi-Not-Connecting/README.md) | Healthy baseline documented; failure simulation not performed 
 | 03 | [No internet access](Problem-03-No-Internet/README.md) | Healthy baseline documented; DNS failure simulated safely |
-| 04 | Printer not printing | Not started |
+| 04 | [Printer not printing](Problem-04-Printer-Not-Working/README.md) | Found a virtual printer Paused and resumed it; stuck job not reproduced |
 | 05 | Software not opening | Not started |
 | 06 | Windows Update failure | Not started |
 | 07 | No sound from speakers | Not started |
