@@ -136,7 +136,7 @@ I practiced diagnosis only. I did not run any repair, reset, reinstall or `sfc` 
 
 ## 15. Screenshots
 ![Reliability Monitor](../screenshots/05-reliability-monitor.png)
-![Network Connection](../screenshots/05-networkconnectionv2-crash.png%20in%20screenshots.png)
+![NetworkconnectionV2 crash detail](../screenshots/05-networkconnectionv2-crash.png)
 
 ## 16. Interview questions (draft answers: rewrite in your own words)
 1. **A program won't open. What do you check first?** The exact error and when it started, then Task Manager for a hidden or frozen copy, then memory.
