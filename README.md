@@ -36,11 +36,15 @@ This is a hands-on learning project for entry-level IT Support, Help Desk and De
 - Acer Aspire A315-44P, AMD Ryzen 7 5700U, 8 GB RAM, NVMe SSD
 - Windows 11
 
-## Skills practiced so far
+## Skills practiced
 
 - Diagnosing performance problems with Task Manager and Resource Monitor
-- Collecting system information with read-only PowerShell commands
-- Separating symptoms from causes and recording limitations honestly
+- Working down a network "ladder" (router, internet by number, DNS, port 443) to find which link is broken
+- Reading Event Viewer and Reliability Monitor records for crashes and hangs
+- Checking services, devices, disks and volumes with read-only PowerShell commands
+- Safely simulating failures (missing program, service, device, DNS server) and recording them as simulations
+- Separating symptoms from causes and recording what I could not establish
+- Reviewing screenshots and command output for private details before publishing
 - Writing technical documentation in Markdown and managing it with Git and GitHub
 
 ## Repository structure
