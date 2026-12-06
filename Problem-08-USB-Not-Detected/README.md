@@ -119,7 +119,7 @@ The USB hardware is detected and working. I did not reproduce a real "USB device
 - No screenshots are linked in this README.
 
 ## 14. Screenshots
-None linked. Check any screenshot for device names that include personal names before using it. Do not show Bluetooth device lists.
+![Device Manager: warning icon on Bluetooth HID Device only](../screenshots/08-device-manager.png)
 
 ## 15. Interview questions (draft answers: rewrite in your own words)
 1. **A user's flash drive doesn't show up. What do you check first?** Plug it into another port, then check whether Windows sees it in Device Manager or Disk Management.
