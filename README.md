@@ -16,7 +16,7 @@ This is a hands-on learning project for entry-level IT Support, Help Desk and De
 | 06 | [Windows Update failure](Problem-06-Windows-Update/README.md) | Healthy baseline documented; no update failure found; missing-service error simulated |
 | 07 | [No sound from speakers](Problem-07-No-Sound/README.md) | Healthy baseline documented; no sound fault found; mute symptom simulated and undone |
 | 08 | [USB device not detected](Problem-08-USB-Not-Detected/README.md) | Healthy USB baseline documented; Bluetooth HID error investigated, cause not established; missing-device error simulated |
-| 09 | Low disk space | Not started |
+| 09 | [Low disk space](Problem-09-Low-Disk-Space/README.md) | Healthy baseline documented (35% free); low-space message and missing drive simulated; nothing deleted |
 | 10 | Computer overheating | Not started |
 
 ## How each problem is documented
